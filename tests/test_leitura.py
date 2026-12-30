@@ -103,6 +103,7 @@ def test_list_recusa_fase_que_nao_existe_e_diz_quais_existem(mcp):
 
 
 def test_list_de_vault_vazio_e_lista_vazia(casa):
+    (casa / "ObsidianVault").mkdir()
     servidor = novo_mcp()
     register_tools(servidor)
 
